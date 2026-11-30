@@ -6,7 +6,7 @@ Albany); `furino-dascole.html` covers Dad's side (Saviano and Nola to Williamsbu
 free archives (FamilySearch, the NYC Municipal Archives, the Italian State Archives' Antenati portal, the
 US National Archives) in October 2026.
 
-- `index.html` — landing page; `bonina-lisuzzo.html` and `furino-dascole.html` — the two family pages (GitHub Pages serves all three)
+- `index.html` — landing page; `bonina-lisuzzo.html` and `furino-dascole.html` — the two family pages; `questions.html` — questions to read aloud with the grandparents on Dad's side (GitHub Pages serves them all)
 - `records/web/` — reduced copies of each record for the pages
 - `records/full/` — the full-resolution research copies (not certified; for filing, certified
   copies are ordered from the archive named under each record). A few records are scans of papers
